@@ -4,6 +4,7 @@ on:
   push:
     branches:
     - main
+    - deploy/k3s-hola
 
 env:
   DOCKER_HUB_ORGANIZATION: ${{ vars.DOCKER_HUB_ORGANIZATION }}
